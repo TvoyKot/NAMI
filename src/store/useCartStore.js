@@ -1,5 +1,5 @@
 import { defineStore } from 'pinia'
-import { ref, computed } from 'vue'
+import { ref, computed, watch, onMounted } from 'vue'
 
 export const useCartStore = defineStore('cart', () => {
   const cart = ref([])
@@ -40,6 +40,29 @@ export const useCartStore = defineStore('cart', () => {
     return cart.value.reduce((acc, product) => acc + product.price * product.quantity, 0)
   })
 
+  const loadFromLocalStorage = () => {
+    const savedCart = localStorage.getItem('cart')
+    if(savedCart) {
+      cart.value = JSON.parse(savedCart)
+    }
+  }
+
+  const saveToLocalStorage = () => {
+    localStorage.setItem('cart', JSON.stringify(cart.value))
+  }
+
+  watch(
+    () => cart.value,
+    () => {
+      saveToLocalStorage()
+    },
+    { deep: true }
+  )
+
+  onMounted(() => {
+    loadFromLocalStorage()
+  })
+
   return {
     cart,
     isDrawerOpen,
@@ -52,5 +75,7 @@ export const useCartStore = defineStore('cart', () => {
     incrementQuantity,
     setProductToCart,
     isSuccessPageOpen,
+    loadFromLocalStorage,
+    saveToLocalStorage
   }
 })

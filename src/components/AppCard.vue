@@ -1,5 +1,5 @@
 <script setup>
-import { computed } from 'vue'
+import { computed, onMounted } from 'vue'
 import { useCartStore } from '../store/useCartStore'
 import { useLikeStore } from '../store/useLikeStore'
 import { useQuantity } from '../hooks/quantity'
@@ -37,12 +37,16 @@ const addToCart = () => {
   cartStore.setProductToCart(product.value)
 }
 
+const isLikedProduct = computed(() => {
+  return likesStore.likedProduct(product.value)
+})
+
 const isProductInCart = computed(() => {
   return cartStore.productInCart(props.id) !== undefined
 })
 
-const isLikedProduct = computed(() => {
-  return likesStore.likedProduct(product.value)
+onMounted(() => {
+  cartStore.loadFromLocalStorage()
 })
 </script>
 
@@ -55,7 +59,7 @@ const isLikedProduct = computed(() => {
       <img
         class="absolute top-8 right-8 cursor-pointer"
         @click="like"
-        :src="!isLikedProduct  ? '/public/heart-icon.svg' : '/public/heart-full-icon.svg'"
+        :src="!isLikedProduct ? '/public/heart-icon.svg' : '/public/heart-full-icon.svg'"
         alt="heart"
       />
     </div>
@@ -69,25 +73,25 @@ const isLikedProduct = computed(() => {
     <div class="flex justify-between items-center">
       <span class="text-xl">{{ price }} ₽</span>
 
-      <button
-        v-if="!isProductInCart"
-        @click="addToCart"
-        class="py-2 px-8 text-white text-base rounded-lg bg-blue-950 hover:bg-blue-800 active:bg-blue-900 cursor-pointer"
-      >
-        В корзину
-      </button>
-      <div v-else>
+      <div v-if="isProductInCart">
         <AppQuantityBlock
           :quantity="quantity"
           @decrement="decrementQuantity"
           @increment="incrementQuantity"
         />
       </div>
+      <button
+        v-else
+        @click="addToCart"
+        class="py-2 px-8 text-white text-base rounded-lg bg-blue-950 hover:bg-blue-800 active:bg-blue-900 cursor-pointer"
+      >
+        В корзину
+      </button>
     </div>
   </div>
 </template>
 <style scoped>
 .card {
-  width: 270px
+  width: 270px;
 }
 </style>

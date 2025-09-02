@@ -15,6 +15,7 @@ const filteredProducts = computed(() => {
     (product) => product.category === props.selectedCategory
   )
 })
+
 </script>
 <template>
   <div

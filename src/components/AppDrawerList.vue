@@ -3,12 +3,11 @@ import { computed } from 'vue'
 import { useCartStore } from '../store/useCartStore'
 import AppDrawerItem from './AppDrawerItem.vue'
 
-const cartStore = useCartStore()    
+const cartStore = useCartStore()
 
 const productsInCart = computed(() => {
   return cartStore.cart
 })
-
 </script>
 <template>
   <AppDrawerItem

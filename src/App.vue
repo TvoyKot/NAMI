@@ -13,8 +13,8 @@ const disabledWindow = computed(() => {
   return cartStore.isDrawerOpen || likeStore.isLikesOpen
 })
 
-watch(disabledWindow, (newVal) => {
-  if (newVal) {
+watch(disabledWindow, () => {
+  if (disabledWindow.value) {
     document.body.classList.add('overflow-hidden')
   } else {
     document.body.classList.remove('overflow-hidden')

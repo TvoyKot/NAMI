@@ -38,7 +38,7 @@ const removeProduct = (id) => {
   >
     <div class="flex flex-col">
       <img class="w-36" :src="imageUrl" alt="roll" />
-      <img src="/public/heart-icon.svg" class="absolute top-1 left-2 cursor-pointer" alt="heart" />
+      <img src="/heart-icon.svg" class="absolute top-1 left-2 cursor-pointer" alt="heart" />
     </div>
     <div class="w-56 flex flex-col justify-start relative">
       <h2 class="text-xl">{{ name }}</h2>
@@ -62,7 +62,7 @@ const removeProduct = (id) => {
       @click="removeProduct(props.id)"
       class="flex justify-start items-center absolute pl-4 w-20 h-20 top-2/4 -right-3 -translate-y-1/2 rounded-s-3xl bg-black overflow-hidden translate-x-5"
     >
-      <img class="h-6 w-6 cursor-pointer" src="/public/trash-icon.svg" alt="trash" />
+      <img class="h-6 w-6 cursor-pointer" src="/trash-icon.svg" alt="trash" />
     </button>
   </div>
 </template>

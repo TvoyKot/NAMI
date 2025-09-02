@@ -6,7 +6,7 @@ export const useRootStore = defineStore('root', () => {
   const allProducts = ref([
     {
       id: 1,
-      imageUrl: '/public/rolls/roll-1.png',
+      imageUrl: '/rolls/roll-1.png',
       name: 'Ролл Ясай',
       weight: 185,
       description: 'Огурец, авокадо, помидор, болгарский перец, листья салата, кунжут',
@@ -17,7 +17,7 @@ export const useRootStore = defineStore('root', () => {
     },
     {
       id: 2,
-      imageUrl: '/public/rolls/roll-2.png',
+      imageUrl: '/rolls/roll-2.png',
       name: 'Мясные роллы',
       weight: 260,
       description: 'Огурец, авокадо, помидор, болгарский перец, листья салата, кунжут',
@@ -28,7 +28,7 @@ export const useRootStore = defineStore('root', () => {
     },
     {
       id: 3,
-      imageUrl: '/public/rolls/roll-3.png',
+      imageUrl: '/rolls/roll-3.png',
       name: 'Ролл лайт',
       weight: 190,
       description: 'Листья салата, огурец, перец, помидор, сырный соус, чипсы',
@@ -39,7 +39,7 @@ export const useRootStore = defineStore('root', () => {
     },
     {
       id: 4,
-      imageUrl: '/public/rolls/roll-4.png',
+      imageUrl: '/rolls/roll-4.png',
       name: 'Ролл веган',
       weight: 230,
       description: 'Листья салата, авокадо, огурец, спаржа, сивид чука, кунжут',
@@ -50,7 +50,7 @@ export const useRootStore = defineStore('root', () => {
     },
     {
       id: 5,
-      imageUrl: '/public/rolls/roll-11.png',
+      imageUrl: '/rolls/roll-11.png',
       name: 'Ролл чиро',
       weight: 210,
       description: 'Листья салата, копченая курица, болгарский перец, твердый сыр, чесночный соус',
@@ -61,7 +61,7 @@ export const useRootStore = defineStore('root', () => {
     },
     {
       id: 6,
-      imageUrl: '/public/rolls/roll-6.png',
+      imageUrl: '/rolls/roll-6.png',
       name: 'Ролл тайол',
       weight: 215,
       description: 'Огурец, помидор, сыр творожный, бекон, сыр маасдам',
@@ -72,7 +72,7 @@ export const useRootStore = defineStore('root', () => {
     },
     {
       id: 7,
-      imageUrl: '/public/rolls/roll-7.png',
+      imageUrl: '/rolls/roll-7.png',
       name: 'Ролл батакон',
       weight: 220,
       description: 'Огурец, сыр творожный, бекон',
@@ -83,7 +83,7 @@ export const useRootStore = defineStore('root', () => {
     },
     {
       id: 8,
-      imageUrl: '/public/rolls/roll-8.png',
+      imageUrl: '/rolls/roll-8.png',
       name: 'Ролл калипсо',
       weight: 195,
       description: 'Сыр творожный, огурец, мидии, стружка тунца',
@@ -94,7 +94,7 @@ export const useRootStore = defineStore('root', () => {
     },
     {
       id: 9,
-      imageUrl: '/public/rolls/roll-9.png',
+      imageUrl: '/rolls/roll-9.png',
       name: 'Ролл кавьяр',
       weight: 240,
       description: 'Сыр творожный, помидор, огурец, мидии, майонез',
@@ -105,7 +105,7 @@ export const useRootStore = defineStore('root', () => {
     },
     {
       id: 10,
-      imageUrl: '/public/rolls/roll-10.png',
+      imageUrl: '/rolls/roll-10.png',
       name: 'Ролл чипу',
       weight: 190,
       description: 'Сыр творожный, лосось, томаго, стружка тунца',
@@ -116,7 +116,7 @@ export const useRootStore = defineStore('root', () => {
     },
     {
       id: 11,
-      imageUrl: '/public/rolls/roll-11.png',
+      imageUrl: '/rolls/roll-11.png',
       name: 'Ролл катана',
       weight: 240,
       description: 'Сыр творожный, краб, огурец, черный кунжут, лососевый тар-тар, спайси соус',
@@ -127,7 +127,7 @@ export const useRootStore = defineStore('root', () => {
     },
     {
       id: 12,
-      imageUrl: '/public/rolls/roll-12.png',
+      imageUrl: '/rolls/roll-12.png',
       name: 'Ролл мишику',
       weight: 210,
       description: 'Угорь, краб, огурец, масаго, сыр творожный,  сырный соус, картофельные чипсы',
@@ -138,7 +138,7 @@ export const useRootStore = defineStore('root', () => {
     },
     {
       id: 13,
-      imageUrl: '/public/rolls/roll-8.png',
+      imageUrl: '/rolls/roll-8.png',
       name: 'Ролл Банзай',
       weight: 185,
       description: 'Помидор, болгарский перец, листья салата, кунжут',
@@ -149,7 +149,7 @@ export const useRootStore = defineStore('root', () => {
     },
     {
       id: 14,
-      imageUrl: '/public/rolls/roll-10.png',
+      imageUrl: '/rolls/roll-10.png',
       name: 'Ролл Самурай',
       weight: 185,
       description: 'Болгарский перец, листья салата, кунжут',
@@ -160,7 +160,7 @@ export const useRootStore = defineStore('root', () => {
     },
     {
       id: 15,
-      imageUrl: '/public/rolls/roll-8.png',
+      imageUrl: '/rolls/roll-8.png',
       name: 'Ролл Банзай',
       weight: 185,
       description: 'Помидор, болгарский перец, листья салата, кунжут',
@@ -171,7 +171,7 @@ export const useRootStore = defineStore('root', () => {
     },
     {
       id: 16,
-      imageUrl: '/public/rolls/roll-10.png',
+      imageUrl: '/rolls/roll-10.png',
       name: 'Ролл Самурай',
       weight: 185,
       description: 'Болгарский перец, листья салата, кунжут',

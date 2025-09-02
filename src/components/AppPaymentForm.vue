@@ -227,7 +227,7 @@ const disabledButton = computed(() => {
             <span v-if="telError" class="text-[12px] text-[#FF0000]">{{ telError }}</span>
           </div>
           <div class="input-wrapper relative">
-            <img src="/public/warnin-icon.svg" class="absolute left-0" alt="icon-user" srcset="" />
+            <img src="/warnin-icon.svg" class="absolute left-0" alt="icon-user" srcset="" />
 
             <input
               id="info"

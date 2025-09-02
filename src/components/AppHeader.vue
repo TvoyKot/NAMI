@@ -29,13 +29,13 @@ const toggleMenu = () => {
       class="max-w-[1210px] header lg:pl-60 pl-20 flex items-center justify-end mx-auto relative py-3 lg:py-7"
     >
       <a href="#" class="flex gap-5 absolute top-50% left-5">
-        <img @click="toggleMenu" class="block lg:hidden" src="/public/burger-menu.svg" alt="" />
+        <img @click="toggleMenu" class="block lg:hidden" src="/burger-menu.svg" alt="" />
         <img
           class="w-[182px] h-[182px] hidden lg:block"
-          src="/public/favicon-logo.svg"
+          src="/favicon-logo.svg"
           alt="logo"
         />
-        <img class="block lg:hidden" src="/public/mini-logo.svg" alt="mini-logo" />
+        <img class="block lg:hidden" src="/mini-logo.svg" alt="mini-logo" />
       </a>
 
       <nav>
@@ -76,7 +76,7 @@ const toggleMenu = () => {
           class="absolute bottom-5 text-sm right-5 rounded-full py-1 px-3 text-blue-950 bg-slate-200"
           >{{ isProductDrawer }}</span
         >
-        <img class="m-auto w-5" src="/public/cart-icon.svg" alt="cart" />
+        <img class="m-auto w-5" src="/cart-icon.svg" alt="cart" />
       </a>
       <a
         @click="openModal('likes')"
@@ -113,7 +113,7 @@ const toggleMenu = () => {
             class="absolute bottom-5 text-sm right-5 rounded-full py-1 px-3 text-blue-950 bg-slate-200"
             >{{ isProductDrawer }}</span
           >
-          <img class="m-auto w-5" src="/public/cart-icon.svg" alt="cart" />
+          <img class="m-auto w-5" src="/cart-icon.svg" alt="cart" />
         </a>
         <a
           @click="openModal('likes')"
@@ -126,7 +126,7 @@ const toggleMenu = () => {
           >
           <img
             class="w-6"
-            :src="isProductInLikes ? '/public/heart-full-icon.svg' : '/public/heart-icon.svg'"
+            :src="isProductInLikes ? '/heart-full-icon.svg' : '/heart-icon.svg'"
             alt="cart"
           />
         </a>

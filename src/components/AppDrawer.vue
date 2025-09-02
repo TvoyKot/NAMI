@@ -58,7 +58,7 @@ const closeForm = () => {
         <AppInfoBlock v-else
           title="Ваша корзина пуста!"
           description="Добавьте вкусные блюда в корзину"
-          image-url="./public/package-icon.png"
+          image-url="/package-icon.png"
           />
         </div>
         <AppDrawerButtons
